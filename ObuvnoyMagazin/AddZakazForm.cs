@@ -21,6 +21,7 @@ namespace ObuvnoyMagazin
             InitializeComponent();
             SetData();
         }
+
         private void SetData() 
         {
             var con = new NpgsqlConnection(connectDB);
@@ -105,14 +106,14 @@ namespace ObuvnoyMagazin
 
         private void button2_Click(object sender, EventArgs e)
         {
-            if (dateTimePickerDostavki.Value < dateTimePickerZakaz.Value) { MessageBox.Show("Дата заказа не может быть больше даты доставки, пожалуйста проверьты даты!", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Error);return; }
-            else if (comboBoxAdress.Text != null || comboBoxFio.Text != null || comboBoxStatus != null || comboBoxAdress.Text != null || listBox1.Items != null) 
+            if (dateTimePickerDostavki.Value < dateTimePickerZakaz.Value) { MessageBox.Show("Дата заказа не может быть больше даты доставки, пожалуйста проверьты даты!", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Error); return; }
+            else if (comboBoxAdress.Text != null || comboBoxFio.Text != null || comboBoxStatus.Text != null || comboBoxAdress.Text != null || listBox1.Items != null)
             {
-                MessageBox.Show("Пожалуйста заполните все поля!!!", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Error); 
-                return; 
+                MessageBox.Show("Пожалуйста заполните все поля!!!", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
             }
             else
-            {  
+            {
                 AddZakaz();
                 MessageBox.Show("Заказ успешно добавлен!", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 this.Close();

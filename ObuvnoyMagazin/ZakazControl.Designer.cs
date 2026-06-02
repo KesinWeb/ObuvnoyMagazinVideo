@@ -29,13 +29,13 @@
         private void InitializeComponent()
         {
             this.panel1 = new System.Windows.Forms.Panel();
+            this.buttonRedact = new System.Windows.Forms.Button();
             this.labelDataZakaza = new System.Windows.Forms.Label();
+            this.buttonDelete = new System.Windows.Forms.Button();
             this.labelAdress = new System.Windows.Forms.Label();
             this.labelStatusZak = new System.Windows.Forms.Label();
             this.labelNomerZak = new System.Windows.Forms.Label();
             this.labelDataDost = new System.Windows.Forms.Label();
-            this.buttonRedact = new System.Windows.Forms.Button();
-            this.buttonDelete = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -54,6 +54,17 @@
             this.panel1.Size = new System.Drawing.Size(576, 113);
             this.panel1.TabIndex = 0;
             // 
+            // buttonRedact
+            // 
+            this.buttonRedact.BackColor = System.Drawing.Color.MediumSpringGreen;
+            this.buttonRedact.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.buttonRedact.Location = new System.Drawing.Point(465, 58);
+            this.buttonRedact.Name = "buttonRedact";
+            this.buttonRedact.Size = new System.Drawing.Size(106, 22);
+            this.buttonRedact.TabIndex = 43;
+            this.buttonRedact.Text = "Редактировать";
+            this.buttonRedact.UseVisualStyleBackColor = false;
+            // 
             // labelDataZakaza
             // 
             this.labelDataZakaza.AutoSize = true;
@@ -63,6 +74,18 @@
             this.labelDataZakaza.Size = new System.Drawing.Size(45, 19);
             this.labelDataZakaza.TabIndex = 4;
             this.labelDataZakaza.Text = "label5";
+            // 
+            // buttonDelete
+            // 
+            this.buttonDelete.BackColor = System.Drawing.Color.MediumSpringGreen;
+            this.buttonDelete.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.buttonDelete.Location = new System.Drawing.Point(465, 81);
+            this.buttonDelete.Name = "buttonDelete";
+            this.buttonDelete.Size = new System.Drawing.Size(106, 22);
+            this.buttonDelete.TabIndex = 42;
+            this.buttonDelete.Text = "Удалить";
+            this.buttonDelete.UseVisualStyleBackColor = false;
+            this.buttonDelete.Click += new System.EventHandler(this.buttonDelete_Click);
             // 
             // labelAdress
             // 
@@ -104,29 +127,6 @@
             this.labelDataDost.TabIndex = 0;
             this.labelDataDost.Text = "label1";
             this.labelDataDost.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // buttonRedact
-            // 
-            this.buttonRedact.BackColor = System.Drawing.Color.MediumSpringGreen;
-            this.buttonRedact.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonRedact.Location = new System.Drawing.Point(465, 58);
-            this.buttonRedact.Name = "buttonRedact";
-            this.buttonRedact.Size = new System.Drawing.Size(106, 22);
-            this.buttonRedact.TabIndex = 43;
-            this.buttonRedact.Text = "Редактировать";
-            this.buttonRedact.UseVisualStyleBackColor = false;
-            // 
-            // buttonDelete
-            // 
-            this.buttonDelete.BackColor = System.Drawing.Color.MediumSpringGreen;
-            this.buttonDelete.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonDelete.Location = new System.Drawing.Point(465, 81);
-            this.buttonDelete.Name = "buttonDelete";
-            this.buttonDelete.Size = new System.Drawing.Size(106, 22);
-            this.buttonDelete.TabIndex = 42;
-            this.buttonDelete.Text = "Удалить";
-            this.buttonDelete.UseVisualStyleBackColor = false;
-            this.buttonDelete.Click += new System.EventHandler(this.buttonDelete_Click);
             // 
             // ZakazControl
             // 

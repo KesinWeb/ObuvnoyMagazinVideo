@@ -328,7 +328,6 @@
             // 
             // pictureBoxPhoto
             // 
-            this.pictureBoxPhoto.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxPhoto.Image")));
             this.pictureBoxPhoto.Location = new System.Drawing.Point(375, 242);
             this.pictureBoxPhoto.Name = "pictureBoxPhoto";
             this.pictureBoxPhoto.Size = new System.Drawing.Size(103, 84);

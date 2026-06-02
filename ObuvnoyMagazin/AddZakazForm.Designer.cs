@@ -30,7 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AddZakazForm));
             this.panel2 = new System.Windows.Forms.Panel();
-            this.labelAddTovar = new System.Windows.Forms.Label();
+            this.labelAddZakaz = new System.Windows.Forms.Label();
             this.labelAdm = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -46,13 +46,13 @@
             this.label4 = new System.Windows.Forms.Label();
             this.comboBoxArticle = new System.Windows.Forms.ComboBox();
             this.numericUpDownQuantity = new System.Windows.Forms.NumericUpDown();
-            this.listBox1 = new System.Windows.Forms.ListBox();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.label8 = new System.Windows.Forms.Label();
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
+            this.listBox1 = new System.Windows.Forms.ListBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDownQuantity)).BeginInit();
             this.SuspendLayout();
@@ -66,15 +66,15 @@
             this.panel2.Size = new System.Drawing.Size(563, 11);
             this.panel2.TabIndex = 45;
             // 
-            // labelAddTovar
+            // labelAddZakaz
             // 
-            this.labelAddTovar.AutoSize = true;
-            this.labelAddTovar.Font = new System.Drawing.Font("Times New Roman", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelAddTovar.Location = new System.Drawing.Point(301, 29);
-            this.labelAddTovar.Name = "labelAddTovar";
-            this.labelAddTovar.Size = new System.Drawing.Size(190, 24);
-            this.labelAddTovar.TabIndex = 44;
-            this.labelAddTovar.Text = "Добавление заказа";
+            this.labelAddZakaz.AutoSize = true;
+            this.labelAddZakaz.Font = new System.Drawing.Font("Times New Roman", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.labelAddZakaz.Location = new System.Drawing.Point(301, 29);
+            this.labelAddZakaz.Name = "labelAddZakaz";
+            this.labelAddZakaz.Size = new System.Drawing.Size(190, 24);
+            this.labelAddZakaz.TabIndex = 44;
+            this.labelAddZakaz.Text = "Добавление заказа";
             // 
             // labelAdm
             // 
@@ -221,15 +221,6 @@
             this.numericUpDownQuantity.Size = new System.Drawing.Size(35, 20);
             this.numericUpDownQuantity.TabIndex = 58;
             // 
-            // listBox1
-            // 
-            this.listBox1.FormattingEnabled = true;
-            this.listBox1.ItemHeight = 14;
-            this.listBox1.Location = new System.Drawing.Point(12, 125);
-            this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(130, 158);
-            this.listBox1.TabIndex = 59;
-            // 
             // label5
             // 
             this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
@@ -269,7 +260,7 @@
             this.label8.BackColor = System.Drawing.Color.Chartreuse;
             this.label8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.label8.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label8.Location = new System.Drawing.Point(148, 125);
+            this.label8.Location = new System.Drawing.Point(148, 127);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(22, 23);
             this.label8.TabIndex = 64;
@@ -280,10 +271,10 @@
             // button2
             // 
             this.button2.BackColor = System.Drawing.Color.Chartreuse;
-            this.button2.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.button2.Location = new System.Drawing.Point(427, 365);
+            this.button2.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button2.Location = new System.Drawing.Point(404, 365);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(113, 28);
+            this.button2.Size = new System.Drawing.Size(136, 28);
             this.button2.TabIndex = 65;
             this.button2.Text = "Добавить заказ";
             this.button2.UseVisualStyleBackColor = false;
@@ -292,14 +283,23 @@
             // button3
             // 
             this.button3.BackColor = System.Drawing.Color.Chartreuse;
-            this.button3.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.button3.Location = new System.Drawing.Point(427, 399);
+            this.button3.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button3.Location = new System.Drawing.Point(404, 399);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(113, 28);
+            this.button3.Size = new System.Drawing.Size(136, 28);
             this.button3.TabIndex = 66;
             this.button3.Text = "Назад";
             this.button3.UseVisualStyleBackColor = false;
             this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // listBox1
+            // 
+            this.listBox1.FormattingEnabled = true;
+            this.listBox1.ItemHeight = 14;
+            this.listBox1.Location = new System.Drawing.Point(13, 127);
+            this.listBox1.Name = "listBox1";
+            this.listBox1.Size = new System.Drawing.Size(129, 158);
+            this.listBox1.TabIndex = 67;
             // 
             // AddZakazForm
             // 
@@ -307,13 +307,13 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(552, 482);
+            this.Controls.Add(this.listBox1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.listBox1);
             this.Controls.Add(this.numericUpDownQuantity);
             this.Controls.Add(this.comboBoxArticle);
             this.Controls.Add(this.label4);
@@ -328,7 +328,7 @@
             this.Controls.Add(this.dateTimePickerZakaz);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.panel2);
-            this.Controls.Add(this.labelAddTovar);
+            this.Controls.Add(this.labelAddZakaz);
             this.Controls.Add(this.labelAdm);
             this.Controls.Add(this.pictureBox1);
             this.Font = new System.Drawing.Font("Times New Roman", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -345,7 +345,7 @@
         #endregion
 
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label labelAddTovar;
+        private System.Windows.Forms.Label labelAddZakaz;
         private System.Windows.Forms.Label labelAdm;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Panel panel1;
@@ -361,12 +361,12 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.ComboBox comboBoxArticle;
         private System.Windows.Forms.NumericUpDown numericUpDownQuantity;
-        private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.ListBox listBox1;
     }
 }
