@@ -65,7 +65,7 @@ namespace ObuvnoyMagazin
                 labelSale.ForeColor = Color.Red;
             }
             labelTotalSales.Text = TotalSales.ToString() + " руб.";
-            pictureBox1.ImageLocation = Path.Combine(Application.StartupPath, "images") + "\\" + Picture;
+            pictureBox1.ImageLocation = Path.Combine(Application.StartupPath, @"..\..\Properties") + "\\" + Picture;
         }
 
         private void buttonDownloadImage_Click(object sender, EventArgs e)

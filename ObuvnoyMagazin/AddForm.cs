@@ -137,7 +137,7 @@ namespace ObuvnoyMagazin
                 numericUpDownDiscount.Value = reader.GetInt32(5);
                 numericUpDownQuantity.Value = reader.GetInt32(6);
                 textBoxOpisanie.Text = reader.GetString(7);
-                pictureBoxPhoto.ImageLocation = reader.IsDBNull(8) ? Path.Combine(Application.StartupPath, "images") + "\\" + "picture.png" : Path.Combine(Application.StartupPath, "images") + "\\" + reader.GetString(8);
+                pictureBoxPhoto.ImageLocation = reader.IsDBNull(8) ? Path.Combine(Application.StartupPath, @"..\..\Properties") + "\\" + "picture.png" : Path.Combine(Application.StartupPath, @"..\..\Properties") + "\\" + reader.GetString(8);
                 buttonDownloadImage.Text = reader.IsDBNull(8) ? "Загрузить фото" : reader.GetString(8);
                 maskedTextBoxArticle.Text = reader.GetString(9);
             }
