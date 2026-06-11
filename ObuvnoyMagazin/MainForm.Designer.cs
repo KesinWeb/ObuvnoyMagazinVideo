@@ -45,8 +45,10 @@
             this.labelPost = new System.Windows.Forms.Label();
             this.radioButtonUbv = new System.Windows.Forms.RadioButton();
             this.radioButtonVzr = new System.Windows.Forms.RadioButton();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.flowLayoutPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // flowLayoutPanel1
@@ -159,7 +161,7 @@
             // 
             // textBoxPoisc
             // 
-            this.textBoxPoisc.Location = new System.Drawing.Point(778, 71);
+            this.textBoxPoisc.Location = new System.Drawing.Point(3, 24);
             this.textBoxPoisc.Name = "textBoxPoisc";
             this.textBoxPoisc.Size = new System.Drawing.Size(131, 20);
             this.textBoxPoisc.TabIndex = 11;
@@ -169,7 +171,7 @@
             this.labelPoisc.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.labelPoisc.AutoSize = true;
             this.labelPoisc.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelPoisc.Location = new System.Drawing.Point(779, 47);
+            this.labelPoisc.Location = new System.Drawing.Point(4, 0);
             this.labelPoisc.Name = "labelPoisc";
             this.labelPoisc.Size = new System.Drawing.Size(42, 15);
             this.labelPoisc.TabIndex = 12;
@@ -183,7 +185,7 @@
             "Все поставщики",
             "Kari",
             "Обувь для вас"});
-            this.comboBoxPost.Location = new System.Drawing.Point(778, 116);
+            this.comboBoxPost.Location = new System.Drawing.Point(3, 69);
             this.comboBoxPost.Name = "comboBoxPost";
             this.comboBoxPost.Size = new System.Drawing.Size(131, 22);
             this.comboBoxPost.TabIndex = 13;
@@ -193,7 +195,7 @@
             // 
             this.labelPost.AutoSize = true;
             this.labelPost.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelPost.Location = new System.Drawing.Point(778, 94);
+            this.labelPost.Location = new System.Drawing.Point(3, 47);
             this.labelPost.Name = "labelPost";
             this.labelPost.Size = new System.Drawing.Size(69, 15);
             this.labelPost.TabIndex = 14;
@@ -202,11 +204,10 @@
             // radioButtonUbv
             // 
             this.radioButtonUbv.AutoSize = true;
-            this.radioButtonUbv.Location = new System.Drawing.Point(782, 144);
+            this.radioButtonUbv.Location = new System.Drawing.Point(7, 97);
             this.radioButtonUbv.Name = "radioButtonUbv";
             this.radioButtonUbv.Size = new System.Drawing.Size(91, 18);
             this.radioButtonUbv.TabIndex = 15;
-            this.radioButtonUbv.TabStop = true;
             this.radioButtonUbv.Text = "По убыванию";
             this.radioButtonUbv.UseVisualStyleBackColor = true;
             this.radioButtonUbv.CheckedChanged += new System.EventHandler(this.radioButtonUbv_CheckedChanged);
@@ -214,14 +215,26 @@
             // radioButtonVzr
             // 
             this.radioButtonVzr.AutoSize = true;
-            this.radioButtonVzr.Location = new System.Drawing.Point(782, 168);
+            this.radioButtonVzr.Location = new System.Drawing.Point(7, 121);
             this.radioButtonVzr.Name = "radioButtonVzr";
             this.radioButtonVzr.Size = new System.Drawing.Size(103, 18);
             this.radioButtonVzr.TabIndex = 16;
-            this.radioButtonVzr.TabStop = true;
             this.radioButtonVzr.Text = "По возрастанию";
             this.radioButtonVzr.UseVisualStyleBackColor = true;
             this.radioButtonVzr.CheckedChanged += new System.EventHandler(this.radioButtonVzr_CheckedChanged);
+            // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.radioButtonVzr);
+            this.panel2.Controls.Add(this.comboBoxPost);
+            this.panel2.Controls.Add(this.radioButtonUbv);
+            this.panel2.Controls.Add(this.textBoxPoisc);
+            this.panel2.Controls.Add(this.labelPost);
+            this.panel2.Controls.Add(this.labelPoisc);
+            this.panel2.Location = new System.Drawing.Point(778, 47);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(148, 139);
+            this.panel2.TabIndex = 17;
             // 
             // MainForm
             // 
@@ -229,12 +242,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(922, 480);
-            this.Controls.Add(this.radioButtonVzr);
-            this.Controls.Add(this.radioButtonUbv);
-            this.Controls.Add(this.labelPost);
-            this.Controls.Add(this.comboBoxPost);
-            this.Controls.Add(this.labelPoisc);
-            this.Controls.Add(this.textBoxPoisc);
             this.Controls.Add(this.buttonZakazAdd);
             this.Controls.Add(this.buttonZakaz);
             this.Controls.Add(this.buttonTovarAdd);
@@ -244,6 +251,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.buttonBack);
             this.Controls.Add(this.flowLayoutPanel1);
+            this.Controls.Add(this.panel2);
             this.Font = new System.Drawing.Font("Times New Roman", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "MainForm";
@@ -251,6 +259,8 @@
             this.Text = "ООО \"Обувь\"";
             this.flowLayoutPanel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -274,5 +284,6 @@
         private System.Windows.Forms.Label labelPost;
         private System.Windows.Forms.RadioButton radioButtonUbv;
         private System.Windows.Forms.RadioButton radioButtonVzr;
+        private System.Windows.Forms.Panel panel2;
     }
 }

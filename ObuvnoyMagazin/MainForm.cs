@@ -64,7 +64,10 @@ namespace ObuvnoyMagazin
 	                                JOIN public.postavshik ON postavshik.id = tovar.postavshik_fk
 	                                JOIN public.proizvoditel ON proizvoditel.id = tovar.proizvoditel_fk
 	                                JOIN public.category ON category.id = tovar.category_fk
-                                    WHERE (name_tovar.name_tovar_pk ILIKE '%{textBoxPoisc.Text}%' OR category.category_pk ILIKE '%{textBoxPoisc.Text}%' OR proizvoditel.proizvoditel_pk ILIKE '%{textBoxPoisc.Text}%' OR opisanie ILIKE '%{textBoxPoisc.Text}%')
+                                    WHERE (name_tovar.name_tovar_pk ILIKE '%{textBoxPoisc.Text}%' 
+                                    OR category.category_pk ILIKE '%{textBoxPoisc.Text}%' 
+                                    OR proizvoditel.proizvoditel_pk ILIKE '%{textBoxPoisc.Text}%' 
+                                    OR opisanie ILIKE '%{textBoxPoisc.Text}%')
                                     AND ('%{Filter}%' IS NULL OR postavshik.postavshik_pk ILIKE '%{Filter}%')
                                     ORDER BY quantity {Sort}";
                 using (NpgsqlCommand cmd = new NpgsqlCommand(sql, con))
@@ -109,7 +112,7 @@ namespace ObuvnoyMagazin
                     {
                         while (reader.Read())
                         {
-                            var tovar = new ZakazControl(reader.GetInt32(0));
+                            var tovar = new ZakazControl(reader.GetInt32(0), Role);
                             tovar.NomerZakaza = reader.GetInt32(0);
                             tovar.DataZakaza = reader.GetDateTime(1);
                             tovar.DataDostavki = reader.GetDateTime(2);
@@ -132,11 +135,13 @@ namespace ObuvnoyMagazin
 
         private void button2_Click(object sender, EventArgs e)
         {
+            panel2.Visible = true;
             Tovar();
         }
 
         private void buttonTovarAdd_Click(object sender, EventArgs e)
         {
+            Tovar();
             AddForm addform = new AddForm();
             addform.ShowDialog();
         }
@@ -174,11 +179,13 @@ namespace ObuvnoyMagazin
 
         private void buttonZakaz_Click(object sender, EventArgs e)
         {
+            panel2.Visible = false;
             Zakaz();
         }
 
         private void buttonZakazAdd_Click(object sender, EventArgs e)
         {
+            Zakaz();
             var addzakazform = new AddZakazForm();
             addzakazform.ShowDialog();
         }

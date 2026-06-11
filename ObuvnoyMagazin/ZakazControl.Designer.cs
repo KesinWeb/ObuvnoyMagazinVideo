@@ -64,6 +64,7 @@
             this.buttonRedact.TabIndex = 43;
             this.buttonRedact.Text = "Редактировать";
             this.buttonRedact.UseVisualStyleBackColor = false;
+            this.buttonRedact.Click += new System.EventHandler(this.buttonRedact_Click);
             // 
             // labelDataZakaza
             // 
